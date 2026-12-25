@@ -25,15 +25,15 @@
 - **Database:** Oracle SQL, PL/SQL, DBMS
 - **Programming:** Python
 - **Data & Analytics:** Power BI
-- **Cloud & AI:** Oracle Cloud, AI Technologies
+- **Cloud & AI:** Azure Cloud, AI Technologies
 - **Core Concepts:** Query Optimization, Stored Procedures, Database Performance
 
 ### 🎓 Certifications
 
+- Power BI Certification
 - Oracle Cloud Infrastructure Foundations
 - OCI AI Foundations Associate
-- Oracle Fusion AI Agent Studio Foundations
-- Power BI Certification
+
 
 ### 🚀 Areas of Interest
 
